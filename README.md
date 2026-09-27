@@ -6,7 +6,7 @@ This project was designed for both personal use and small-scale production, with
 
 Channel Driver to used with ASL3: Simpleusb
 
-The complete KiCad schematic, PCB (Work-in-progress), and design files are publicly available under the **CC-BY-SA-4.0** license.
+The complete KiCad schematic, PCB, and design files are publicly available under the **CC-BY-SA-4.0** license.
 
 Notes: If you are using buck converters to power Raspberry Pi boards, make sure the switching frequency is greater than 1 MHz for clean audio interfacing. Low-cost converters are often a significant source of RFI, although this circuit can eliminate most of it.
 
